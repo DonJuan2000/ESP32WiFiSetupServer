@@ -1,0 +1,20 @@
+{
+  "name": "ESP32WifiSetupServer",
+  "version": "1.0.0",
+  "description": "A simple webserver class to connect ESP32 to WiFi networks",
+  "keywords": ["esp32", "wifi", "webserver", "manager"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/"
+  },
+  "build": {
+    "extraScript": "scripts/copy_data.py"
+  },
+  "frameworks": "arduino",
+  "platform": "espressif32",
+  "dependencies": {
+    "esp32async/AsyncTCP": "@^3.5.0",
+    "ESP32Async/ESPAsyncWebServer": "@^3.12.0",
+    "bblanchon/ArduinoJson": "@^7.4.3"
+  }
+}
